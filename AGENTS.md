@@ -1,0 +1,1 @@
+仓库信息和规范见 [README](README.md) 和 [CONTRIBUTING](CONTRIBUTING.md)
