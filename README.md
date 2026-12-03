@@ -21,7 +21,7 @@ npx skills update
 
 | Skill | 简介 |
 | --- | --- |
-| [psych-lesson-plan](./skills/psych-lesson-plan/SKILL.md) | 中学 (初中与高中) 心理健康教育课程教案设计与优化专家, 支持单课时详案、单元系列规划、教材校本改编、循证调研设计与既有教案诊断优化, 内置 38 份清洗版国家政策与伦理守则库 |
+| [psych-lesson-plan](./skills/psych-lesson-plan/SKILL.md) | 中学 (初中与高中) 心理健康教育课程教案设计与优化专家, 支持单课时详案、单元系列规划、教材校本改编、循证调研设计与既有教案诊断优化, 内置 39 份清洗版国家政策与伦理守则库 |
 
 ## 3 开发指南
 
